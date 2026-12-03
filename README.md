@@ -105,27 +105,110 @@ The backend supports the four fundamental database operations:
 
 These operations are handled through backend API endpoints and SQL queries.
 
-## Project Structure
+## Installation and Setup
+
+### Prerequisites
+
+Install the following:
+
+- Flutter SDK
+- Dart SDK (included with Flutter)
+- Android Studio
+- Node.js and npm
+- MySQL Server
+- MySQL Workbench
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/expense-tracker-flutter-mysql.git
+
+cd expense-tracker-flutter-mysql
+```
+
+Replace `YOUR_USERNAME` with your GitHub username.
+
+### 2. Set Up the MySQL Database
+
+1. Open MySQL Workbench.
+2. Connect to your MySQL server.
+3. Create the database named `expense_tracker_db`.
+4. Import the SQL file available in the `database` directory.
+5. Verify that the tables have been created.
+
+### 3. Configure and Run the Backend
+
+Navigate to the backend directory:
+
+```bash
+cd backend
+```
+
+Install the required dependencies:
+
+```bash
+npm install
+```
+
+Configure the MySQL connection settings in the backend configuration file. Keep actual database credentials private and do not commit them to GitHub.
+
+Start the backend:
+
+```bash
+node server.js
+```
+
+The backend runs on port `3000` in the development configuration used by this project.
+
+### 4. Set Up the Flutter Frontend
+
+Open a separate terminal and navigate to the frontend directory:
+
+```bash
+cd frontend
+```
+
+Install Flutter dependencies:
+
+```bash
+flutter pub get
+```
+
+Make sure the backend API base URL is configured correctly for your execution environment.
+
+For the Android emulator, the host machine's local backend is accessed using:
 
 ```text
-expense-tracker-flutter-mysql/
-│
-├── frontend/
-│   ├── lib/
-│   ├── android/
-│   ├── assets/
-│   ├── pubspec.yaml
-│   └── pubspec.lock
-│
-├── backend/
-│   ├── server.js
-│   ├── db.js
-│   ├── package.json
-│   └── package-lock.json
-│
-├── database/
-│   └── mysql.sql
-│
-├── screenshots/
-│
-├── .gitignore
+http://10.0.2.2:3000
+```
+
+Run the application:
+
+```bash
+flutter run
+```
+
+## API and Database Integration
+
+The Flutter frontend communicates with the Node.js backend through HTTP requests.
+
+The backend processes incoming requests, executes database operations through mysql2, and returns responses to the frontend in JSON format.
+
+Parameterized SQL queries are used for database operations, and bcrypt is used for password hashing and verification.
+
+## Future Improvements
+
+- Enhanced user authentication and authorization.
+- Improved transaction filtering and reporting.
+- Budget tracking and notifications.
+- Additional financial analytics.
+- More comprehensive input validation and error handling.
+- Improved synchronization between local and remote data.
+
+## Academic Project
+
+Developed as a team-based academic DBMS project, demonstrating mobile application development, backend API implementation, relational database design and CRUD operations.
+
+---
+
+**Technologies:** Flutter · Dart · Node.js · Express.js · MySQL · REST APIs · SQL · bcrypt
