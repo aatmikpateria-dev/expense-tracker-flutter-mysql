@@ -121,12 +121,10 @@ Install the following:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/expense-tracker-flutter-mysql.git
+git clone https://github.com/aatmikpateria-dev/expense-tracker-flutter-mysql.git
 
 cd expense-tracker-flutter-mysql
 ```
-
-Replace `YOUR_USERNAME` with your GitHub username.
 
 ### 2. Set Up the MySQL Database
 
